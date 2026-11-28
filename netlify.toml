@@ -1,0 +1,10 @@
+[build]
+  publish = "public"
+
+[server.scale]
+  max = 1
+
+[[redirects]]
+  from = "/chat"
+  to = "/chat.html"
+  status = 200

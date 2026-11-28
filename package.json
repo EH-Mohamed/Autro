@@ -1,0 +1,14 @@
+{
+  "name": "autro-chat",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "@netlify/database": "^2.0.4",
+    "@netlify/server": "^0.1.6",
+    "socket.io": "^4.8.4"
+  }
+}
